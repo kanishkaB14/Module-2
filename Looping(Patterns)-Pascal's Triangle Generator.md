@@ -22,10 +22,7 @@ To write a Python program that generates **Pascal's Triangle** using numbers. Th
      C(n, k) = \frac{n!}{k!(n-k)!}
      \]
 5. Print all rows of Pascal’s Triangle.
-6. End the program.
-
----
-
+6. End the progra.
 ## 🧪 Program
 ```
 import math
